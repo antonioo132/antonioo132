@@ -1,16 +1,26 @@
-## Hi there 👋
+# Антон Бадамшин
 
-<!--
-**antonioo132/antonioo132** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Учусь на втором курсе программной инженерии в УУНиТ по сетевой программе с МФТИ (Центр подготовки ТОП-ИТ). Ищу стажировку в разработке.
 
-Here are some ideas to get you started:
+## Проекты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[HackFlow](https://github.com/antonioo132/HackFlow)** · JavaScript, Node.js, Docker  
+С командой Code Invaders заняли **2-е место** на хакатоне Hack Flow. На нашей платформе участники собирают команду, подают заявку, распределяют задачи на доске и сдают решение. Эксперты оставляют обратную связь прямо в проекте.
+
+**[Каталог книг](https://github.com/antonioo132/test_sait)** · Python, FastAPI, Jinja2  
+Учебное веб-приложение с регистрацией и входом. Пользователь может просматривать каталог, добавлять и удалять книги.
+
+**Графический редактор** · C#, Windows Forms  
+Реализовал выделение и перемещение фигур, изменение цвета и размера. Фигуры можно объединять во вложенные группы, сохранять в файл и загружать обратно.
+
+## Соревнования
+
+- **1-е место** на хакатоне re:actionstack, 2026.
+- **Финал RuCode** по алгоритмическому программированию, дивизион E–F, 2025.
+- **Honorable Mention** на ICPC Ural Qualification, 2025.
+
+## Что изучаю
+
+Практикуюсь в [ООП на C++](https://github.com/antonioo132/laba_oop2), проектирую таблицы и пишу SQL-запросы в PostgreSQL. Работаю с Git и Linux, изучаю Spring.
+
+[Написать в Telegram](https://t.me/mcant0ha)
